@@ -1,0 +1,14 @@
+[
+  {
+    "q": "¿Qué es MCP en el contexto de IA y aplicaciones?",
+    "a": "MCP es un patrón donde la IA traduce lenguaje natural a una petición estructurada (por ejemplo JSON con endpoint y parámetros), una aplicación responde con datos estructurados, y la IA vuelve a traducir esos datos a una respuesta humana. La clave es separar: intención (IA) y ejecución (aplicación)."
+  },
+  {
+    "q": "Dame un ejemplo de RAG en una frase.",
+    "a": "RAG es buscar fragmentos relevantes en una base vectorial y dárselos a un modelo generativo para que responda apoyándose en esos fragmentos."
+  },
+  {
+    "q": "¿Cuál es la diferencia entre chunks crudos y una respuesta final en RAG+IA?",
+    "a": "Los chunks crudos son fragmentos recuperados tal cual del corpus; la respuesta final es un texto redactado por el LLM que sintetiza y explica usando esos chunks como evidencia."
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "ollama_base_url": "http://localhost:11434",
+  "chat_model": "llama3.2:3b",
+  "embed_model": "nomic-embed-text",
+  "model_rationale": {
+    "chat_model": {
+      "why_this_model": "Modelo pequeño/medio pensado para uso local: buen equilibrio entre rapidez y calidad. Menor consumo de VRAM/RAM que modelos grandes, latencia más baja, suficiente para tareas de extracción a JSON, síntesis y razonamiento corto en un MiniSaaS."
+    },
+    "embed_model": {
+      "why_this_model": "Modelo de embeddings optimizado para similitud semántica. Muy rápido y con huella de memoria baja comparado con LLMs generativos; ideal para RAG y para entrenamiento tipo memoria (Q/A)."
+    }
+  },
+  "rag": {
+    "persist_dir": "storage\\chroma",
+    "default_collection": "exam_rag",
+    "chunk_chars": 900,
+    "chunk_overlap": 150
+  }
+}

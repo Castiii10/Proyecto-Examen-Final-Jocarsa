@@ -1,0 +1,24 @@
+Este corpus sirve para demostrar RAG, RAG+IA, empaquetado y una visualización CSS3D.
+
+RAG (Retrieval Augmented Generation) consiste en:
+1) Partir documentos grandes en fragmentos (chunks).
+2) Convertir cada chunk a un vector (embedding) que captura su significado.
+3) Guardar embeddings y texto en una base de datos vectorial (por ejemplo ChromaDB).
+4) Ante una pregunta, generar el embedding de la pregunta y buscar los chunks más parecidos.
+5) Devolver al usuario los chunks relevantes o pasarlos a un modelo generativo para redactar una respuesta final.
+
+MCP como concepto práctico:
+Una IA actúa como “traductor” entre lenguaje humano y llamadas a una aplicación. El flujo típico es:
+1) Usuario: pregunta en lenguaje natural.
+2) IA: lo convierte a una petición estructurada (por ejemplo JSON con endpoint y parámetros).
+3) Aplicación/MiniSaaS: devuelve datos estructurados.
+4) IA: interpreta esos datos y redacta una respuesta humana.
+
+Entrenamiento mínimo con parejas pregunta/respuesta:
+Una forma simple y demostrable es crear una “memoria” con pares Q/A en JSON, indexarla con embeddings y, en inferencia, recuperar el ejemplo más parecido y usarlo como demostración (few-shot). Antes: el modelo puede responder genérico. Después: incorpora la respuesta aprendida o el estilo esperado.
+
+IA agéntica:
+Un agente recibe una misión y ejecuta un bucle de planificación y acción. En cada iteración:
+1) Decide el siguiente paso.
+2) Elige una herramienta (consultar un RAG, llamar una API interna, etc.).
+3) Observa el resultado y se replanifica hasta completar la misión o agotar pasos.
